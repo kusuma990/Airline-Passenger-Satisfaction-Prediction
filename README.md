@@ -470,6 +470,7 @@ Computer Science and Engineering Graduate
 
 - GitHub: [Kusuma990](https://github.com/Kusuma990)
 - Hugging Face: [Airline Passenger Satisfaction App](https://huggingface.co/spaces/Kusuma990/Airline_Passenger_Satisfaction)
+- Linkedin : [My_Linkedin](www.linkedin.com/in/kusuma-kumari-bodduluri)
 
 ---
 
